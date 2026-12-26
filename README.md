@@ -11,11 +11,14 @@
 <br>
 
 <div align="center">
-  <a href="https://github.com/Cold-Source">
-    <img src="https://img.shields.io/badge/COLD_SOURCE-0D1117?style=for-the-badge&logo=github&logoColor=white&labelColor=2d333b" alt="Cold Source">
+  <a href="https://github.com/Chest-Software">
+    <img src="https://img.shields.io/badge/CHEST_SOFTWARE-0D1117?style=for-the-badge&logo=github&logoColor=white&labelColor=2d333b" alt="Chest Software">
   </a>
-  <a href="https://github.com/Nova-Arch-Linux">
-    <img src="https://img.shields.io/badge/NOVA_ARCH_LINUX-1793D1?style=for-the-badge&logo=archlinux&logoColor=white&labelColor=0D1117" alt="Nova Arch Linux">
+  <a href="https://github.com/lungoOS">
+    <img src="https://img.shields.io/badge/LUNGOOS-1793D1?style=for-the-badge&logo=archlinux&logoColor=white&labelColor=0D1117" alt="LungoOS">
+  </a>
+  <a href="https://github.com/Integral-team-s-projects">
+    <img src="https://img.shields.io/badge/INTEGRAL_TEAM%27S_PROJECTS-6552A3?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" alt="Integral team's projects">
   </a>
 </div>
 
@@ -23,9 +26,8 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=REKISX&theme=github-dark&hide_border=true&area=true&custom_title=&bg_color=0D1117&color=58A6FF&line=79C0FF&point=FFFFFF">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=REKISX&theme=github-light&hide_border=true&area=true&custom_title=&bg_color=FFFFFF&color=0969DA&line=1F883D&point=1F2328">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=REKISX&theme=github-dark&hide_border=true&area=true" alt="activity graph">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/REKISX/REKISX/snake/snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/REKISX/REKISX/snake/snake.svg" width="100%" alt="Snake eating REKISX's GitHub contributions">
   </picture>
 </div>
 
@@ -35,7 +37,7 @@
   <img width="15" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="45" />
   <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="45" alt="C" title="C" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/c/c-original.svg" height="45" alt="C" title="C" />
   <img width="15" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="45" />
   <img width="15" />
@@ -60,20 +62,23 @@
   <img width="15" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="45" />
   <img width="15" />
-  <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/codex-color.svg" height="45" alt="Codex" title="Codex" />
+  <img src="https://raw.githubusercontent.com/REKISX/REKISX/main/codex.svg" width="54" height="54" alt="Codex" title="Codex" />
   <img width="15" />
-  <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/opencode.svg" height="45" alt="OpenCode" title="OpenCode" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/simple-icons/opencode.svg?color=%23ffffff&height=64">
+    <img src="https://api.iconify.design/logos/opencode-icon.svg?height=54" height="54" alt="OpenCode" title="OpenCode" />
+  </picture>
 </div>
 
 <br>
 
 <div align="center">
   <b>📦 ACTIVE IN</b><br><br>
-  <a href="https://github.com/Cold-Source/Cold-Source-SDK">
+  <a href="https://github.com/Chest-Software/Cold-Source-SDK">
     <img src="https://img.shields.io/badge/Cold_Source_SDK-2d333b?style=for-the-badge&logo=cplusplus&logoColor=white" alt="SDK">
   </a>
-  <a href="https://github.com/Nova-Arch-Linux">
-    <img src="https://img.shields.io/badge/Nova_Arch_Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white" alt="Nova">
+  <a href="https://github.com/lungoOS">
+    <img src="https://img.shields.io/badge/LungoOS-1793D1?style=for-the-badge&logo=archlinux&logoColor=white" alt="LungoOS">
   </a>
 </div>
 
