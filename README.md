@@ -26,8 +26,8 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/REKISX/REKISX/snake/snake-dark.svg">
-    <img src="https://raw.githubusercontent.com/REKISX/REKISX/snake/snake.svg" width="100%" alt="Snake eating REKISX's GitHub contributions">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/REKISX/REKISX/refs/heads/snake/snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/REKISX/REKISX/refs/heads/snake/snake.svg" width="100%" alt="Snake eating REKISX's GitHub contributions">
   </picture>
 </div>
 
